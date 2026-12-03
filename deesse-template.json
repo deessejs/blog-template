@@ -1,0 +1,51 @@
+{
+  "$schema": "https://app.deessejs.com/schema/template/v1.json",
+  "formatVersion": 1,
+  "name": "blog-starter",
+  "title": "Blog Starter",
+  "description": "Blog starter with MDX content, syntax highlighting, and OG image generation.",
+  "type": "template:starter",
+  "version": "0.0.1",
+  "source": {
+    "repo": "deessejs/blog-template"
+  },
+  "includes": [
+    "**/*"
+  ],
+  "excludes": [
+    ".git/**",
+    ".env",
+    ".env.local",
+    ".env.*.local",
+    "**/.env",
+    "**/.env.local",
+    "**/.env.*.local",
+    "**/node_modules/**",
+    "**/.next/**",
+    "**/.turbo/**",
+    "**/.cache/**",
+    "**/coverage/**",
+    "**/dist/**",
+    "**/out/**",
+    "**/.claude/**",
+    "**/AGENTS.md",
+    "**/CLAUDE.md",
+    ".github/CODEOWNERS",
+    ".changeset/**",
+    "**/CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    ".DS_Store",
+    "**/.DS_Store",
+    "deesse-template.json"
+  ],
+  "license": "MIT",
+  "category": "content",
+  "labels": [
+    "blog",
+    "content",
+    "mdx",
+    "nextjs"
+  ],
+  "previewImage": "public/ship-blog-posts.png"
+}
